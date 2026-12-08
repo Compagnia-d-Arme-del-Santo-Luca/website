@@ -2,6 +2,24 @@ import type { Event } from './types.js'
 
 export const events: Event[] = [
   {
+    id: '2027-Battaglia-di-Castagnaro',
+    title: 'Battaglia di Castagnaro',
+    date: new Date('2027-03-14'),
+    location: {
+      name: 'Castagnaro',
+      city: 'Castagnaro (VR)',
+      lat: 45.131728,
+      lng: 11.409024,
+      link: 'https://maps.app.goo.gl/wUQRSFoenw3yQGpcA',
+    },
+    link: 'https://www.facebook.com/battagliadicastagnaro',
+    image: 'images/events/2027/battaglia-di-castagnaro.webp',
+    details: {
+      description:
+        "La Compagnia d'Arme del Santo Luca partecipa alla rievocazione storica della Battaglia di Castagnaro, svoltasi il 11 marzo 1387 tra le truppe veronesi e padovane.",
+    },
+  },
+  {
     id: '2027-armi-e-bagagli',
     title: 'Armi e Bagagli',
     date: new Date('2027-03-20'),
@@ -21,21 +39,21 @@ export const events: Event[] = [
     },
   },
   {
-    id: '2026-Battaglia-di-Castagnaro',
-    title: 'Battaglia di Castagnaro',
-    date: new Date('2026-03-15'),
+    id: '2026-fiaccolata-natale-imola',
+    title: 'Fiaccolata storica della Corte Alidosiana',
+    date: new Date('2026-12-27'),
     location: {
-      name: 'Castagnaro',
-      city: 'Castagnaro (VR)',
-      lat: 45.131728,
-      lng: 11.409024,
-      link: 'https://maps.app.goo.gl/wUQRSFoenw3yQGpcA',
+      name: 'Imola',
+      city: 'Imola (BO)',
+      lat: 44.353889,
+      lng: 11.707689,
+      link: 'https://maps.app.goo.gl/Nyy9UQvmiWdVF1Rb6',
     },
-    link: 'https://www.facebook.com/battagliadicastagnaro',
-    image: 'images/events/2026/battaglia-di-castagnaro.webp',
+    link: 'https://www.culturaimola.it/events/fiaccolata-storica-della-corte-alidosiana-2026',
+    image: 'images/events/2026/fiaccolata-imola.webp',
     details: {
       description:
-        "La Compagnia d'Arme del Santo Luca partecipa alla rievocazione storica della Battaglia di Castagnaro, svoltasi il 11 marzo 1387 tra le truppe veronesi e padovane.",
+        'Partendo dal piazzale della Rocca Sforzesca, la fiaccolata si snoderà per le vie della città, attraversando via Garibaldi, via Bughetti e via Emilia, per giungere in Piazza Matteotti alle ore 17.30, dove la Corte Alidosiana offrirà un suggestivo saluto alla città.',
     },
   },
   {

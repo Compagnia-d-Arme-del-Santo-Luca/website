@@ -33,7 +33,7 @@ const EventDialog: React.FC<EventDialogProps> = ({ event, onClose }) => {
           {event.details?.title ?? event.title}
         </Typography>
       </DialogTitle>
-      <DialogContent>
+      <DialogContent sx={{ overflow: 'visible' }}>
         <Stack spacing={1} sx={{ mb: 2 }}>
           <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
             <LocationOnIcon fontSize="small" color="primary" />
